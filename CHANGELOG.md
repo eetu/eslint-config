@@ -6,10 +6,17 @@ Notable changes to @anarkisti/eslint-config. The format follows
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-30
+
 ### Changed
 
 - Import sorting (eslint-plugin-simple-import-sort 14) handles string literals as export
   names (`export { a as "a-b" }`); a file that uses them may need `eslint --fix` once.
+
+### Fixed
+
+- The README's install command pulled in TypeScript 7, which crashes ESLint. The command
+  now asks for `typescript@6`.
 
 ## [1.1.0] - 2026-06-19
 
@@ -31,6 +38,7 @@ Notable changes to @anarkisti/eslint-config. The format follows
 - `@anarkisti/eslint-config/svelte`: a function taking your `svelte.config.js`, giving the
   Node preset plus eslint-plugin-svelte's rules for Svelte 5 and SvelteKit.
 
-[Unreleased]: https://github.com/eetu/eslint-config/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/eetu/eslint-config/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/eetu/eslint-config/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/eetu/eslint-config/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/eetu/eslint-config/releases/tag/v1.0.0

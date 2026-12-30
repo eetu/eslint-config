@@ -3,14 +3,15 @@
 Shared ESLint flat configs for Node, React, Svelte and plain web projects in TypeScript.
 They sort imports, remove unused ones and leave formatting to Prettier.
 
-For a new project, use
+For a new project, or one on TypeScript 7, use
 [`@anarkisti/biome-config`](https://github.com/eetu/biome-config), which formats and lints
-in one tool. This package is for projects that still run ESLint.
+in one tool. This package is for projects that still run ESLint, and they need to stay on
+TypeScript 6 because typescript-eslint doesn't support 7.
 
 ## Install
 
 ```bash
-yarn add -D @anarkisti/eslint-config eslint typescript
+yarn add -D @anarkisti/eslint-config eslint typescript@6
 ```
 
 ## Use it
