@@ -14,6 +14,10 @@ updates:
         update-types:
           - minor
           - patch
+    ignore:
+      # typescript-eslint needs TypeScript 6.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
 
   # github-actions only honours `default-days`: the semver-* keys break its parsing.
   - package-ecosystem: github-actions
